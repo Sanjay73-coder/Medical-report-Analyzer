@@ -1,0 +1,25 @@
+# Images and Screenshots
+*.png
+*.jpg
+*.jpeg
+*.webp
+*.tiff
+tmp_*
+temp_*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Analysis Cache
+.analysis_cache/
+
+# Streamlit
+.streamlit/
+
+# OS files
+.DS_Store
+Thumbs.db
